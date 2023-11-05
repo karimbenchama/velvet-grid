@@ -4,3 +4,4 @@
 - 2023-10-28: style landing page
 - 2023-10-28: add whitelist merkle verification
 - 2023-11-03: add CI workflow
+- 2023-11-05: configure hardhat network
