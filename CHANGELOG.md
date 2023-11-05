@@ -5,3 +5,4 @@
 - 2023-10-28: add whitelist merkle verification
 - 2023-11-03: add CI workflow
 - 2023-11-05: configure hardhat network
+- 2023-11-05: clean up unused imports
