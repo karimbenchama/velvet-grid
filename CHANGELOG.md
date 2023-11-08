@@ -7,3 +7,4 @@
 - 2023-11-05: configure hardhat network
 - 2023-11-05: clean up unused imports
 - 2023-11-08: fix royalty calculation
+- 2023-11-08: bump dependency versions
