@@ -6,3 +6,4 @@
 - 2023-11-03: add CI workflow
 - 2023-11-05: configure hardhat network
 - 2023-11-05: clean up unused imports
+- 2023-11-08: fix royalty calculation
