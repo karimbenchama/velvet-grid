@@ -8,3 +8,4 @@
 - 2023-11-05: clean up unused imports
 - 2023-11-08: fix royalty calculation
 - 2023-11-08: bump dependency versions
+- 2023-11-08: add metadata generation script
