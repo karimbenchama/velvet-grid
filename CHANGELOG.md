@@ -9,3 +9,4 @@
 - 2023-11-08: fix royalty calculation
 - 2023-11-08: bump dependency versions
 - 2023-11-08: add metadata generation script
+- 2023-11-10: update contract compiler
